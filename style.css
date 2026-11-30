@@ -259,6 +259,19 @@ section
     font-weight: 700;
     font-size: 1.5em;
 }
+.returnbtn
+{
+    font-size: 1em;
+    color: #f4eee5;
+    background: #8d3a39;
+    display: inline-block;
+    padding: 10px 30px;
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    border-radius: 15px;
+}
 .row .col50 .imgBx
 {
     position: relative;
