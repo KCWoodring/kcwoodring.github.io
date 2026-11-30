@@ -227,7 +227,11 @@ ul
 
 video
 {
-	opacity: 0.5;
+    width: 100%;
+    display: block;
+    /* Fades from 100% visible at the top to 0% visible at the bottom */
+    -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
 }
 
 .GGJ26
