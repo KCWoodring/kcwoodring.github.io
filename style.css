@@ -161,6 +161,10 @@ header .logo span
 {
     color: #8d3a39;
 }
+header .newlogo span
+{
+    color: #8d3a39;
+}
 header.navigation
 {
     position: relative;
@@ -182,6 +186,30 @@ header.sticky .navigation li a
     color: #111;
 }
 header.sticky .navigation li a:hover
+{
+    color: #8d3a39;
+}
+header.newnavigation
+{
+    position: relative;
+}
+header .newnavigation li
+{
+    list-style: none;
+    margin-left: 30px;
+    display: inline-block;
+}
+header .newnavigation li a
+{
+    text-decoration: none;
+    color: #111;
+    font-weight: 600;
+}
+header.sticky .newnavigation li a
+{
+    color: #111;
+}
+header.sticky .newnavigation li a:hover
 {
     color: #8d3a39;
 }
