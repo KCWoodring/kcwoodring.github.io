@@ -139,14 +139,16 @@ header .logo
 {
     color: #f4eee5;
     font-weight: 700;
-    font-size: 2em;
+    font-size: clamp(2rem, 4vw + 1rem, 4rem);
+    white-space: nowrap;
     text-decoration: none;
 }
 header .newlogo
 {
     color: #111;
     font-weight: 700;
-    font-size: 2em;
+    font-size: clamp(2rem, 4vw + 1rem, 4rem);
+    white-space: nowrap;
     text-decoration: none;
 }
 header.sticky .newlogo
