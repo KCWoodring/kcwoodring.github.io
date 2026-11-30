@@ -16,6 +16,11 @@ body
 {
     background-color: #f4eee5
 }
+body:has(.popup[style*="visibility: visible"]) 
+{
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
 p
 {
     font-weight: 600;
