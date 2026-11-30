@@ -7,12 +7,12 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="popup" style={{visibility: this.state.visibility }}>
+   <div class="popup" style={{visibility: this.state.visibility }}>
     	<div class="GGJ26" style="padding: 30px" style={{display: this.state.display }}>
         	<h1>Global Game Jam 2026</h1>
             <h2>At A Glance</h2>
         	<p>I was the head organizer for Global Game Jam 2026 at the CMII.</p>
-            <iframe width="373" height="210" src="https://www.youtube.com/embed/R88wBhdGGCg?si=7eT0LYck15M5RIrR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe id="yt-video" width="373" height="210" src="https://www.youtube.com/embed/R88wBhdGGCg?si=7eT0LYck15M5RIrR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <a href="Copy of GGJ Keynote Presentation.pdf" class="btn" download="GGJ2026_CMII_KeynotePresentation">Check out my Keynote Presentation Slides!</a>
         </div>
         <div class="GGX" style="padding: 30px" style={{display: this.state.display }}>
@@ -20,7 +20,7 @@
         	<div class="imgBx">
                 <img src="GGXGroup.jpg" width="128" height="128">
             </div>
-            <iframe width="373" height="210" src="https://www.youtube.com/embed/MCKyiTBGOL0?si=JwIT9rhutfDJ2xCf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe id="yt-video" width="373" height="210" src="https://www.youtube.com/embed/MCKyiTBGOL0?si=JwIT9rhutfDJ2xCf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <a href="https://docs.google.com/presentation/d/1aQ1IIxvshcXPZNezVdod4wqgKXaIr44hJwFyqwKPgSc/edit?usp=sharing" class="btn">Check out the Branding Guidelines!</a>
         </div>
         <div class="scarycrab" style="padding: 30px" style={{display: this.state.display }}>
@@ -47,7 +47,7 @@
                 <img src="PdevPresentation.jpg" width="128" height="128">
             </div>
             <h2>How to Jam Panel Hosted by GGDA</h2>
-            <iframe width="373" height="210" src="https://www.youtube.com/embed/Qh6MU22oxSc?si=Fw1GyyJBRpW_W_HU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe id="yt-video" width="373" height="210" src="https://www.youtube.com/embed/Qh6MU22oxSc?si=Fw1GyyJBRpW_W_HU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <a href="https://kwoodring.itch.io/pi-day-at-pantherdev" class="btn">Play The Pi Day Escape Room!</a>
         </div>
         <div class="laughattack" style="padding: 30px" style={{display: this.state.display }}>
@@ -56,9 +56,9 @@
                 <img src="GGJ Win.jpg" width="128" height="128">
             </div>
             <h2>Work in Progress GGDA Presentation</h2>
-            <iframe width="373" height="210" src="https://www.youtube.com/embed/3wZuFxX3RxM?si=g9rXZi8rE4uClh1A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe id="yt-video" width="373" height="210" src="https://www.youtube.com/embed/3wZuFxX3RxM?si=g9rXZi8rE4uClh1A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <h2>Best in Georgia Presentation</h2>
-            <iframe width="373" height="210" src="https://www.youtube.com/embed/d_RERscQFKo?si=xGyuihm9abl01spn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe id="yt-video" width="373" height="210" src="https://www.youtube.com/embed/d_RERscQFKo?si=xGyuihm9abl01spn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <a href="https://cmii.gsu.edu/2024/02/01/cmii-and-pantherdev-announce-winners-of-global-game-jam-2024-gsu-jam-site/" class="btn">News Article About the Game</a>
             <a href="https://kwoodring.itch.io/laugh-attack" class="btn">Play Now!</a>
         </div>
@@ -221,6 +221,10 @@
             
             const georgiadevs = document.querySelectorAll('.georgiadev');
             georgiadevs.forEach(georgiadev => {georgiadev.style.display='none';});
+            
+      		const iframe = document.getElementById('yt-video');
+      		// Reassigning the src reloads the iframe and stops playback
+      		iframe.src = iframe.src;
         }
     </script>
 </body>
