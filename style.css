@@ -26,32 +26,6 @@ p
     font-weight: 600;
     color: #111;
 }
-.banner
-{
-    position: relative;
-    width: 100%;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-size: cover;
-}
-.banner .content
-{
-    max-width: 900px;
-    text-align: center;
-}
-.banner .content h2
-{
-    font-size: 5em;
-    font-family: Notedry;
-    color: #2B0D25;
-}
-.banner .content p
-{
-    font-size: 1em;
-    color: #2B0D25;
-}
 .box
 {
   display: flex;
