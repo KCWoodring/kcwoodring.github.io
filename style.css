@@ -142,6 +142,17 @@ header .logo
     font-size: 2em;
     text-decoration: none;
 }
+header .newlogo
+{
+    color: #111;
+    font-weight: 700;
+    font-size: 2em;
+    text-decoration: none;
+}
+header.sticky .newlogo
+{
+    color: #111;
+}
 header.sticky .logo
 {
     color: #111;
