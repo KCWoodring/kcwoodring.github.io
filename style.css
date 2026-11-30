@@ -184,8 +184,6 @@ header.sticky .navigation li a:hover
 }
 .popup
 {
-  width: 50%;
-  height: 50%;
   background: #f7cbb8;
   z-index: 1500;
   position: fixed;
