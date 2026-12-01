@@ -109,7 +109,6 @@ p
     display: grid;
   	grid-template-columns: repeat(2, 1fr); 
   	gap: 16px;
-    padding: 0 18px;
     max-height: 0;
     overflow: scroll;
     transition: max-height 0.2s ease-out;
