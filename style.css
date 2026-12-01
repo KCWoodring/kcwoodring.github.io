@@ -316,6 +316,18 @@ video
     mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
 }
 
+.videoOverlay
+{
+
+  display: grid;
+  place-items: center; 
+}
+
+.videoOverlayItem
+{
+	grid-area: 1 / 1; 
+}
+
 .GGJ26
 {
 	display: none;
