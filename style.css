@@ -235,13 +235,7 @@ section
 {
     position: relative;
     width: 100%;
-    display: flex;
     justify-content: space-between;
-}
-.row .col50
-{
-    position: relative;
-    width: 48%;
 }
 .personalAbout
 {
@@ -277,8 +271,8 @@ section
 .row .col50 .imgBx
 {
     position: relative;
-    width: 300px;
-    height: 300px;
+    width: 30vh;
+    height: 30vh;
     object-fit: contain;
 }
 .row .col50 .imgBx img
@@ -286,8 +280,8 @@ section
     position: absolute;
     top: 0;
     left: 0;
-    width: 300px;
-    height: 300px;
+    width: 30vh;
+    height: 30vh;
     object-fit: contain;
 }
 
