@@ -243,6 +243,21 @@ section
     justify-content: space-evenly;
     align-items: flex-start;
 }
+.projectbtn
+{
+    font-size: 1em;
+    color: #f4eee5;
+    background: #8d3a39;
+    display: inline-block;
+    padding: 10px 30px;
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    border-radius: 15px;
+    width: 200px;
+    height: 200px;
+}
 .titleText
 {
     color: #111;
