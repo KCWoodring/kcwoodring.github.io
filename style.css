@@ -219,7 +219,6 @@ header.sticky .newnavigation li a:hover
   position: fixed;
   inset: 0;
   margin: auto;
-  display: grid;
   place-items: center;
   visibility: hidden;
   overflow: scroll;
