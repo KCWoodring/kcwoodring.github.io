@@ -60,6 +60,8 @@ p
     font-size: 1em;
     color: #f4eee5;
     background: #8d3a39;
+    width: clamp(10px, 5vw, 800px);
+    height: clamp(10px, 5vw, 800px);
     border-radius: 50%;
     display: inline-flex;
     align-items: center;
