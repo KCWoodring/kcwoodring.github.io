@@ -106,15 +106,19 @@ p
 }
 .content 
 {
-    display: grid;
-  	grid-template-columns: repeat(2, 1fr); 
   	gap: 16px;
+    justify-content: left;
     max-height: 0;
     overflow: scroll;
     transition: max-height 0.2s ease-out;
     background-color: #f4eee5;
     border-style:solid;
     border-color:#f7cbb8;
+}
+.underHeaderProjects
+{
+	display: grid;
+  	grid-template-columns: repeat(2, 1fr);
 }
 header
 {
