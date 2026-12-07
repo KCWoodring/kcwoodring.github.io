@@ -6,8 +6,9 @@
     <title>Kacy Woodring Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+  
 <body>
-   <div class="popup" style={{visibility: this.state.visibility }}>
+ <div class="popup" style={{visibility: this.state.visibility }}>
     	<div class="GGJ26" style="padding: 30px" style={{display: this.state.display }}>
         	<h1>Global Game Jam 2026</h1>
             <h2>At A Glance</h2>
@@ -75,84 +76,160 @@
     </div>
     
     <header>
-        <a href="index.html" class="newlogo">GoGo K. Art<span>.</span></a>
-        <ul class="newnavigation">
+        <a href="index.html" class="logo">GoGo K. Art<span>.</span></a>
+        <ul class="navigation">
             <li><a href="index.html">Home</a></li>
             <li><a href="AboutMe.html">About</a></li>
             <li><a href="Projects.html">Projects</a></li>
         </ul>
-    </header>
+	</header>
+	
     <section class="banner" id="banner">
     </section>
-
-    
-    
+        
     <div class="videoOverlay" id="videoOverlay">
     	<video autoplay loop muted playsinline class="videoOverlayItem" id="myVideo">
   			<source src="Demo.mp4" type="video/mp4">
 		</video>
     </div>
+	
+    <section>
+          <h1>Event Management</h1>
+          <div class="underHeaderProjects">
+          	<div class="box">
+                  <button type="button" class="projectbtn" onclick="globalGameJam()">
+                      <img src="GlobalGameJam.png" width="128" height="128"> 
+                      <p> </p>
+                      Global Game Jam '26
+                  </button>
+              </div>
+              <div class="box">
+                  <button type="button" class="projectbtn" onclick="pantherDev()"> 
+                      <img src="PdevPresentation.jpg" width="128" height="128">
+                      <p> </p>
+                      PantherDev
+                  </button>
+              </div>
+              <div class="box">
+                  <button type="button" class="projectbtn" onclick="georgiaDev()">
+                      <img src="GeorgiaDev.jpg" width="128" height="128">  
+                      <p> </p>
+                      GeorgiaDev
+                  </button>
+              </div>
+          </div>
+          <h1>Outreach</h1>
+          <div class="underHeaderProjects">
+          	<div class="box">
+                  <button type="button" class="projectbtn" onclick="globalGameJam()">
+                      <img src="GlobalGameJam.png" width="128" height="128"> 
+                      <p> </p>
+                      Global Game Jam '26
+                  </button>
+              </div>
+              <div class="box">
+                  <button type="button" class="projectbtn" onclick="georgiaGameDevelopmentExpo()">                 
+                      <img src="GGXGroup.jpg" width="128" height="128">
+                      <p> </p>
+                      GGX
+                  </button>
+              </div>
+              <div class="box">
+                  <button type="button" class="projectbtn" onclick="pantherDev()"> 
+                      <img src="PdevPresentation.jpg" width="128" height="128">
+                      <p> </p>
+                      PantherDev
+                  </button>
+              </div>
+              <div class="box">
+                  <button type="button" class="projectbtn" onclick="laughAttack()">
+                      <img src="GGJ Win.jpg" width="128" height="128">   
+                      <p> </p>
+                      Laugh Attack
+                  </button>
+              </div>
+          </div>
+          <h1>Marketing</h1>
+          <div class="underHeaderProjects">
+          	<div class="box">
+                  <button type="button" class="projectbtn" onclick="georgiaGameDevelopmentExpo()">                 
+                      <img src="GGXGroup.jpg" width="128" height="128">
+                      <p> </p>
+                      GGX
+                  </button>
+              </div>
+          </div>
+          <h1>Graphic Design</h1>
+          <div class="underHeaderProjects">
+          	<div class="box">
+                  <button type="button" class="projectbtn" onclick="georgiaGameDevelopmentExpo()">                 
+                      <img src="GGXGroup.jpg" width="128" height="128">
+                      <p> </p>
+                      GGX
+                  </button>
+              </div>
+              <div class="box">
+                  <button type="button" class="projectbtn" onclick="georgiaDev()">
+                      <img src="GeorgiaDev.jpg" width="128" height="128">  
+                      <p> </p>
+                      GeorgiaDev
+                  </button>
+              </div>
+          </div>
+          <h1>3D Animation</h1>
+          <div class="underHeaderProjects">
+              <div class="box">
+                  <button type="button" class="projectbtn" onclick="scaryCrab()"> 
+                      <img src="ScaryCrabGroup.jpg" width="128" height="128">
+                      <p> </p>
+                      Scary Crab
+                  </button>
+              </div>
+          </div>
+          <h1>Programming</h1>
+          <div class="underHeaderProjects">
+              <div class="box">
+                  <button type="button" class="projectbtn" onclick="scaryCrab()"> 
+                      <img src="ScaryCrabGroup.jpg" width="128" height="128">
+                      <p> </p>
+                      Scary Crab
+                  </button>
+              </div>
+              <div class="box">
+                  <button type="button" class="projectbtn" onclick="laughAttack()">
+                      <img src="GGJ Win.jpg" width="128" height="128">   
+                      <p> </p>
+                      Laugh Attack
+                  </button>
+              </div>
+        	</div>
+    </section>
+
+	
     
-<section class="menu" id="menu">
-        <button type="button" class="collapsible"><h2 class="titleText">My Projects</h2></button>
-        <div class="content">
-            <div class="box">
-                <button type="button" class="projectbtn" onclick="globalGameJam()">
-                    <img src="GlobalGameJam.png" width="128" height="128"> 
-                    <p> </p>
-                    Global Game Jam '26
-                </button>
-                <p>Event Management</p>
-                <p>Outreach</p>
-            </div>
-            <div class="box">
-                <button type="button" class="projectbtn" onclick="georgiaGameDevelopmentExpo()">                 
-                    <img src="GGXGroup.jpg" width="128" height="128">
-                    <p> </p>
-                    GGX
-                </button>
-                <p>Marketing</p>
-                <p>Graphic Design</p>
-            </div>
-            <div class="box">
-                <button type="button" class="projectbtn" onclick="scaryCrab()"> 
-                    <img src="ScaryCrabGroup.jpg" width="128" height="128">
-                    <p> </p>
-                	Scary Crab
-                </button>
-                <p>Programming</p>
-                <p>3D Animation</p>
-            </div>
-                <div class="box">
-                <button type="button" class="projectbtn" onclick="pantherDev()"> 
-                    <img src="PdevPresentation.jpg" width="128" height="128">
-                    <p> </p>
-                    PantherDev
-                </button>
-                <p>Event Management</p>
-                <p>Outreach</p>
-            </div>
-            <div class="box">
-                <button type="button" class="projectbtn" onclick="georgiaDev()">
-                    <img src="GeorgiaDev.jpg" width="128" height="128">  
-                    <p> </p>
-                    GeorgiaDev
-                </button>
-                <p>Event Management</p>
-                <p>Graphic Design</p>
-            </div>
-                <div class="box">
-                <button type="button" class="projectbtn" onclick="laughAttack()">
-                    <img src="GGJ Win.jpg" width="128" height="128">   
-                    <p> </p>
-                    Laugh Attack
-                </button>
-                <p>Programming</p>
-                <p>Outreach</p>
+    <section class="personalAbout" id="personalAbout">
+        <div class="stackedNumsandLinks" id="NumbersAndLinks">
+            <div class="links" id="links">
+                <a href="https://github.com/KCWoodring" target="_blank" class="circlebtn">
+  					<img src="gitbetter.png" alt="Github">
+				</a>
+                <a href="https://kwoodring.itch.io/" target="_blank" class="circlebtn">
+  					<img src="itchupdate.png" alt="Itch">
+				</a>
+                <a href="https://www.linkedin.com/in/kacy-woodring-b903762a9" target="_blank" class="circlebtn">
+  					<img src="linked2.png" alt="LinkedIn">
+				</a>
+                <a href="https://www.youtube.com/@gogo-k-art" target="_blank" class="circlebtn">
+  					<img src="youtubebetter.png" alt="Youtube">
+				</a>
+                <a href="mailto:gogo.k.art.business@gmail.com" class="circlebtn">
+  					<img src="mail2.png" alt="Email">
+				</a>
+                <a href="MyResume.pdf" class="btn" download="KacyWoodring_Resume">Download My Resume</a>
             </div>
         </div>
     </section>
-
+	
     <script type="text/javascript">
         window.addEventListener("scroll", function() {
             const header = document.querySelector("header");
