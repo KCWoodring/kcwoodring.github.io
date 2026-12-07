@@ -34,7 +34,6 @@ p
   align-items: center;
   text-align: center;
   min-height: 200px;
-  flex-direction: column; /* Stacks items vertically */
   gap: 10px;
 }
 .btn
@@ -117,8 +116,8 @@ p
 }
 .underHeaderProjects
 {
-	display: grid;
-  	grid-template-columns: repeat(2, 1fr);
+	display: flex;
+  	flex-direction: row;
 }
 header
 {
